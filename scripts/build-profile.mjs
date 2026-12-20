@@ -429,7 +429,10 @@ async function updateReadme(d) {
   } catch {
     return;
   }
+  const v = `${d.now.getUTCFullYear()}${String(d.now.getUTCMonth() + 1).padStart(2, '0')}${String(d.now.getUTCDate()).padStart(2, '0')}${String(d.now.getUTCHours()).padStart(2, '0')}${String(d.now.getUTCMinutes()).padStart(2, '0')}`;
   const next = readme
+    .replace(/assets\/tiny-analyst-light\.svg(?:\?v=[^"\s>]*)?/g, `assets/tiny-analyst-light.svg?v=${v}`)
+    .replace(/assets\/tiny-analyst-dark\.svg(?:\?v=[^"\s>]*)?/g, `assets/tiny-analyst-dark.svg?v=${v}`)
     .replace(/<!-- SHIPPED:START -->[\s\S]*?<!-- SHIPPED:END -->/, `<!-- SHIPPED:START -->\n${shippedBlock(d)}\n<!-- SHIPPED:END -->`)
     .replace(/<!-- STATS:START -->[\s\S]*?<!-- STATS:END -->/, `<!-- STATS:START -->\n${statsBlock(d)}\n<!-- STATS:END -->`);
   if (next !== readme) await writeFile(readmePath, next);

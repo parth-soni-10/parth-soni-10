@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tiny-analyst-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/tiny-analyst-light.svg">
-  <img src="assets/tiny-analyst-light.svg" alt="Tiny Analyst card: a pixel analyst types 'hi, i'm parth, data analyst in dublin' at a desk with a chart monitor, beside live GitHub stats." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tiny-analyst-dark.svg?v=202612200058">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tiny-analyst-light.svg?v=202612200058">
+  <img src="assets/tiny-analyst-light.svg?v=202612200058" alt="Tiny Analyst card: a pixel analyst types 'hi, i'm parth, data analyst in dublin' at a desk with a chart monitor, beside live GitHub stats." width="100%">
 </picture>
 
 <!-- SHIPPED:START -->
@@ -38,7 +38,7 @@
 **Skills:** Python · SQL · Rust · TypeScript · Cloudflare · Supabase
 
 <!-- STATS:START -->
-**21** public repos · **652** merged PRs · **4,953** contributions in the last 12 months · **48-day** current streak
+**21** public repos · **652** merged PRs · **4,954** contributions in the last 12 months · **48-day** current streak
 <!-- STATS:END -->
 
 **Contact:** [Portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [LinkedIn](https://www.linkedin.com/in/parth-soni-1a6025191/) · [soni.soni.parth@gmail.com](mailto:soni.soni.parth@gmail.com)
