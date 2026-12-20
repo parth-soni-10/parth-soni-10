@@ -1,4 +1,4 @@
-name: Refresh Tiny Analyst
+name: Refresh profile
 
 on:
   push:
@@ -11,8 +11,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: tiny-analyst-refresh
-  cancel-in-progress: true
+  group: profile-refresh
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -26,19 +26,29 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Rebuild SVGs and README blocks from GitHub data
+      - name: Rebuild the Tiny Analyst card from GitHub data
         run: node scripts/build-profile.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Rebuild the profile summary cards from GitHub data
+        uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: parth-soni-10
+          THEME: github
+          TIME_ZONE: Europe/Dublin
+          AUTO_PUSH: false
+
       - name: Commit refreshed files as Parth Soni
         run: |
-          if git diff --quiet; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "Parth Soni"
           git config user.email "76111886+parth-soni-10@users.noreply.github.com"
-          git add README.md assets/tiny-analyst-light.svg assets/tiny-analyst-dark.svg
-          git commit -m "chore: refresh Tiny Analyst stats"
+          git add -A
+          git commit -m "chore: refresh profile cards"
           git push

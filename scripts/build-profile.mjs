@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds the Tiny Analyst cards and refreshes the live blocks in README.md.
+// Builds the Tiny Analyst card and bumps its cache-busting URL in README.md.
 // Data comes from the GitHub API. No dependencies.
 
 import { readFile, writeFile } from 'node:fs/promises';
@@ -97,7 +97,7 @@ async function collect(now) {
   const monday = startOfWeekUTC(now);
   const from = new Date(now.getTime() - 364 * 86400000);
 
-  const [calendar, latestCommits, weekCommits, merged, repos] = await Promise.all([
+  const [calendar, latestCommits, weekCommits, repos] = await Promise.all([
     (async () => {
       const query = `query($login:String!,$from:DateTime!,$to:DateTime!){
         user(login:$login){
@@ -118,7 +118,6 @@ async function collect(now) {
     })(),
     request(`${API}/search/commits?q=${encodeURIComponent(`author:${LOGIN} is:public -repo:${LOGIN}/${LOGIN}`)}&sort=committer-date&order=desc&per_page=1`),
     request(`${API}/search/commits?q=${encodeURIComponent(`author:${LOGIN} committer-date:>=${isoDay(monday)} is:public -repo:${LOGIN}/${LOGIN}`)}&per_page=1`),
-    request(`${API}/search/issues?q=${encodeURIComponent(`is:pr is:merged is:public author:${LOGIN}`)}&sort=updated&order=desc&per_page=30`),
     request(`${API}/users/${LOGIN}/repos?per_page=100&sort=pushed`),
   ]);
 
@@ -150,23 +149,6 @@ async function collect(now) {
 
   const publicRepos = repos.filter((repo) => !repo.fork && !repo.private && repo.name !== LOGIN);
 
-  const seen = new Set();
-  const recentPrs = [];
-  for (const item of merged.items || []) {
-    const repo = item.repository_url.split('/').slice(-2).join('/');
-    if (seen.has(repo)) continue;
-    seen.add(repo);
-    recentPrs.push({
-      number: item.number,
-      title: item.title,
-      url: item.html_url,
-      repo,
-      project: friendlyName(repo),
-      at: new Date(item.pull_request?.merged_at || item.closed_at),
-    });
-    if (recentPrs.length === 4) break;
-  }
-
   return {
     now,
     monday,
@@ -179,10 +161,8 @@ async function collect(now) {
     streak,
     best,
     commitsThisWeek: weekCommits.total_count ?? 0,
-    mergedPrs: merged.total_count ?? 0,
     totalContributions: calendar.totalContributions ?? 0,
     reposShipped: publicRepos.length,
-    recentPrs,
     updatedLabel: fmtStamp(now),
   };
 }
@@ -409,18 +389,6 @@ const THEMES = {
   },
 };
 
-function shippedBlock(d) {
-  if (!d.recentPrs.length) return '**shipped lately:** no merged pull requests found yet.';
-  const links = d.recentPrs
-    .map((pr) => `<a href="${esc(pr.url)}">${esc(pr.project)} #${pr.number}</a>`)
-    .join(' · ');
-  return `**shipped lately:** ${links}`;
-}
-
-function statsBlock(d) {
-  return `**${num(d.reposShipped)}** public repos · **${num(d.mergedPrs)}** merged PRs · **${num(d.totalContributions)}** contributions in the last 12 months · **${num(d.streak)}-day** current streak`;
-}
-
 async function updateReadme(d) {
   const readmePath = path.join(ROOT, 'README.md');
   let readme;
@@ -431,20 +399,19 @@ async function updateReadme(d) {
   }
   const v = `${d.now.getUTCFullYear()}${String(d.now.getUTCMonth() + 1).padStart(2, '0')}${String(d.now.getUTCDate()).padStart(2, '0')}${String(d.now.getUTCHours()).padStart(2, '0')}${String(d.now.getUTCMinutes()).padStart(2, '0')}`;
   const next = readme
-    .replace(/assets\/tiny-analyst-light\.svg(?:\?v=[^"\s>]*)?/g, `assets/tiny-analyst-light.svg?v=${v}`)
-    .replace(/assets\/tiny-analyst-dark\.svg(?:\?v=[^"\s>]*)?/g, `assets/tiny-analyst-dark.svg?v=${v}`)
-    .replace(/<!-- SHIPPED:START -->[\s\S]*?<!-- SHIPPED:END -->/, `<!-- SHIPPED:START -->\n${shippedBlock(d)}\n<!-- SHIPPED:END -->`)
-    .replace(/<!-- STATS:START -->[\s\S]*?<!-- STATS:END -->/, `<!-- STATS:START -->\n${statsBlock(d)}\n<!-- STATS:END -->`);
+    .replace(/assets\/tiny-analyst\.svg(?:\?v=[^"'\s>)]*)?/g, `assets/tiny-analyst.svg?v=${v}`)
+    .replace(
+      /profile-summary-card-output\/github\/4-productive-time\.svg(?:\?v=[^"'\s>)]*)?/g,
+      `profile-summary-card-output/github/4-productive-time.svg?v=${v}`,
+    );
   if (next !== readme) await writeFile(readmePath, next);
 }
 
 async function main() {
   const now = new Date();
   const data = await collect(now);
-  const light = buildSvg(THEMES.light, data);
-  const dark = buildSvg(THEMES.dark, data);
-  await writeFile(path.join(ROOT, 'assets', 'tiny-analyst-light.svg'), light);
-  await writeFile(path.join(ROOT, 'assets', 'tiny-analyst-dark.svg'), dark);
+  const svg = buildSvg(THEMES.light, data);
+  await writeFile(path.join(ROOT, 'assets', 'tiny-analyst.svg'), svg);
   await updateReadme(data);
   console.log(
     JSON.stringify(
@@ -456,9 +423,7 @@ async function main() {
         bestStreak: data.best,
         reposShipped: data.reposShipped,
         next: data.lastProject,
-        mergedPrs: data.mergedPrs,
         contributions: data.totalContributions,
-        recentPrs: data.recentPrs.map((pr) => `${pr.project} #${pr.number}`),
       },
       null,
       2,
