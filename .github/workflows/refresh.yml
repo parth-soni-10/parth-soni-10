@@ -1,0 +1,44 @@
+name: Refresh Tiny Analyst
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiny-analyst-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Rebuild SVGs and README blocks from GitHub data
+        run: node scripts/build-profile.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit refreshed files as Parth Soni
+        run: |
+          if git diff --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "Parth Soni"
+          git config user.email "76111886+parth-soni-10@users.noreply.github.com"
+          git add README.md assets/tiny-analyst-light.svg assets/tiny-analyst-dark.svg
+          git commit -m "chore: refresh Tiny Analyst stats"
+          git push
