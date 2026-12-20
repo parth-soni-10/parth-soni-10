@@ -1,11 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tiny-analyst-dark.svg?v=202612201116">
-  <source media="(prefers-color-scheme: light)" srcset="assets/tiny-analyst-light.svg?v=202612201116">
-  <img src="assets/tiny-analyst-light.svg?v=202612201116" alt="Tiny Analyst card: a pixel analyst types 'hi, i'm parth, data analyst in dublin' at a desk with a chart monitor, beside live GitHub stats." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tiny-analyst-dark.svg?v=202612201625">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tiny-analyst-light.svg?v=202612201625">
+  <img src="assets/tiny-analyst-light.svg?v=202612201625" alt="Tiny Analyst card: a pixel analyst types 'hi, i'm parth, data analyst in dublin' at a desk with a chart monitor, beside live GitHub stats." width="100%">
 </picture>
 
 <!-- SHIPPED:START -->
-**shipped lately:** <a href="https://github.com/parth-soni-10/ContentTrackerDashboard/pull/55">Content Tracker #55</a> · <a href="https://github.com/parth-soni-10/UCD-CSNL-Module_Picker/pull/30">CSNL Module Picker #30</a> · <a href="https://github.com/parth-soni-10/Portfolio-website/pull/40">Portfolio #40</a> · <a href="https://github.com/parth-soni-10/RBI-Weekly-Data-Dashboard/pull/76">RBI Weekly Dashboard #76</a>
+**shipped lately:** <a href="https://github.com/parth-soni-10/Game-Data/pull/142">Game Hours #142</a> · <a href="https://github.com/parth-soni-10/Irish-Visa-Tracker/pull/644">Irish Visa Tracker #644</a> · <a href="https://github.com/parth-soni-10/ContentTrackerDashboard/pull/55">Content Tracker #55</a> · <a href="https://github.com/parth-soni-10/UCD-CSNL-Module_Picker/pull/30">CSNL Module Picker #30</a>
 <!-- SHIPPED:END -->
 
 **Say hi:** [parth-portfolio-wb.pages.dev](https://parth-portfolio-wb.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/parth-soni-1a6025191/) · [email](mailto:soni.soni.parth@gmail.com)
@@ -38,7 +38,7 @@
 **Skills:** Python · SQL · Rust · TypeScript · Cloudflare · Supabase
 
 <!-- STATS:START -->
-**21** public repos · **679** merged PRs · **5,039** contributions in the last 12 months · **48-day** current streak
+**21** public repos · **688** merged PRs · **5,065** contributions in the last 12 months · **48-day** current streak
 <!-- STATS:END -->
 
 **Contact:** [Portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [LinkedIn](https://www.linkedin.com/in/parth-soni-1a6025191/) · [soni.soni.parth@gmail.com](mailto:soni.soni.parth@gmail.com)
