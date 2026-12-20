@@ -116,9 +116,9 @@ async function collect(now) {
       if (!c) throw new Error('No contribution calendar in GraphQL response');
       return c;
     })(),
-    request(`${API}/search/commits?q=${encodeURIComponent(`author:${LOGIN}`)}&sort=committer-date&order=desc&per_page=1`),
-    request(`${API}/search/commits?q=${encodeURIComponent(`author:${LOGIN} committer-date:>=${isoDay(monday)}`)}&per_page=1`),
-    request(`${API}/search/issues?q=${encodeURIComponent(`is:pr is:merged author:${LOGIN}`)}&sort=updated&order=desc&per_page=30`),
+    request(`${API}/search/commits?q=${encodeURIComponent(`author:${LOGIN} is:public -repo:${LOGIN}/${LOGIN}`)}&sort=committer-date&order=desc&per_page=1`),
+    request(`${API}/search/commits?q=${encodeURIComponent(`author:${LOGIN} committer-date:>=${isoDay(monday)} is:public -repo:${LOGIN}/${LOGIN}`)}&per_page=1`),
+    request(`${API}/search/issues?q=${encodeURIComponent(`is:pr is:merged is:public author:${LOGIN}`)}&sort=updated&order=desc&per_page=30`),
     request(`${API}/users/${LOGIN}/repos?per_page=100&sort=pushed`),
   ]);
 
