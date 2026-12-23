@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
   <title id="title">Tiny Analyst card for Parth Soni</title>
-  <desc id="desc">A pixel analyst types: hi, i'm parth, data analyst in dublin. Live GitHub stats: shipping, 171 commits this week, 51 day streak, 23 repos shipped, next Game Hours.</desc>
+  <desc id="desc">A pixel analyst types: hi, i'm parth, data analyst in dublin. Live GitHub stats: shipping, 186 commits this week, 51 day streak, 24 repos shipped, next Irish Visa Tracker.</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
     .title { font-weight: 800; letter-spacing: 2.4px; }
@@ -31,7 +31,7 @@
     <text x="58" y="29" class="title" font-size="15" fill="#1F2328">TINY ANALYST</text>
     <text x="58" y="43" font-size="10.5" fill="#6B6257">a small pixel desk, fed by live GitHub data</text>
     <circle cx="676" cy="26" r="3.5" fill="#1A7F37" class="live"/>
-    <text x="928" y="29" text-anchor="end" font-size="10" letter-spacing="0.7" fill="#6B6257">LIVE · UPDATED 23 DEC 2026, 12:47 UTC</text>
+    <text x="928" y="29" text-anchor="end" font-size="10" letter-spacing="0.7" fill="#6B6257">LIVE · UPDATED 23 DEC 2026, 22:21 UTC</text>
   </g>
 
   <!-- pixel scene -->
@@ -155,13 +155,13 @@
     <text x="568" y="75" class="label">STATUS</text>
     <rect x="568" y="82" width="9" height="9" fill="#1A7F37" class="livepix"/>
     <text x="583" y="95" class="value" font-size="20" fill="#1A7F37">shipping</text>
-    <text x="908" y="92" class="sub" text-anchor="end" fill="#8A7F71">last commit 51 min ago</text>
+    <text x="908" y="92" class="sub" text-anchor="end" fill="#8A7F71">last commit 13 min ago</text>
     <line x1="568" y1="105" x2="908" y2="105" stroke="#E7DDCC" stroke-width="1"/>
   
     
     <text x="568" y="116" class="label">COMMITS THIS WEEK</text>
     
-    <text x="568" y="136" class="value" font-size="23" fill="#1F2328">171</text>
+    <text x="568" y="136" class="value" font-size="23" fill="#1F2328">186</text>
     <text x="908" y="133" class="sub" text-anchor="end" fill="#8A7F71">since Mon 21 Dec</text>
     <line x1="568" y1="146" x2="908" y2="146" stroke="#E7DDCC" stroke-width="1"/>
   
@@ -175,14 +175,14 @@
     
     <text x="568" y="198" class="label">REPOS SHIPPED</text>
     
-    <text x="568" y="218" class="value" font-size="23" fill="#1F2328">23</text>
+    <text x="568" y="218" class="value" font-size="23" fill="#1F2328">24</text>
     <text x="908" y="215" class="sub" text-anchor="end" fill="#8A7F71">public, original</text>
     <line x1="568" y1="228" x2="908" y2="228" stroke="#E7DDCC" stroke-width="1"/>
   
     
     <text x="568" y="239" class="label">NEXT</text>
     
-    <text x="568" y="259" class="value" font-size="17" fill="#1F2328">Game Hours</text>
+    <text x="568" y="259" class="value" font-size="17" fill="#1F2328">Irish Visa Tracker</text>
     <text x="568" y="271" class="sub" fill="#8A7F71">last touched 23 Dec 2026</text>
     
   
