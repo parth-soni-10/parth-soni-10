@@ -14,7 +14,11 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 ### stats
 
 <p align="center">
-<img align="top" src="https://github-readme-stats.vercel.app/api?username=parth-soni-10&amp;show_icons=true&amp;hide_stars=true&amp;bg_color=fffaf0&amp;title_color=d9650b&amp;text_color=2b2b2b&amp;icon_color=d9650b&amp;border_color=e6dccb" alt="Parth Soni's GitHub stats" width="396">&nbsp;&nbsp;<img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth-soni-10&amp;layout=compact&amp;bg_color=fffaf0&amp;title_color=d9650b&amp;text_color=2b2b2b&amp;icon_color=d9650b&amp;border_color=e6dccb" alt="Parth Soni's top languages" width="396">
+<img src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/0-profile-details.svg" alt="Parth Soni's GitHub profile details" width="700">
+</p>
+
+<p align="center">
+<img align="top" src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Parth Soni's most commit language" width="340">&nbsp;&nbsp;<img align="top" src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/3-stats.svg" alt="Parth Soni's GitHub stats" width="340">
 </p>
 
 ### productive time
