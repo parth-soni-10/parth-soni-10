@@ -1,33 +1,38 @@
 <p align="center">
-  <img src="assets/tiny-analyst.svg?v=202612290119" alt="Tiny Analyst card: a pixel analyst at a desk, with live GitHub status, commits this week and current streak." width="100%">
+  <img src="assets/tiny-analyst.svg?v=202612290213" alt="Tiny Analyst card: a pixel analyst at a desk, with live GitHub status, commits this week and current streak." width="100%">
 </p>
 
 Data analyst in Dublin. I turn messy data into clear dashboards and small tools. Python · SQL · Rust · TypeScript · Cloudflare · Supabase.
+
+<p align="center">
+  <a href="https://parth-portfolio-wb.pages.dev/"><b>Portfolio</b></a> · <a href="https://github.com/parth-soni-10"><b>GitHub</b></a> · <a href="https://medium.com/@soni.soni.parth"><b>Medium</b></a>
+</p>
 
 ### building lately
 
 - [Game Hours](https://gamehours.pages.dev/) — logs Windows game sessions automatically and shows play time in a web dashboard.
 - [Irish Visa Tracker](https://irishvisaupdatetracker.pages.dev/) — searches published Irish visa decisions from six offices by application number.
+- [TerraLens](https://terralensearth.pages.dev/) — a NASA Earth trend explorer with 46 years of observations across 259 global tiles and 26 signals.
 - [cents.](https://cents-app.pages.dev/) — a calm, private expense tracker that runs in the browser.
 - [Portfolio](https://parth-portfolio-wb.pages.dev/) — my data analytics portfolio: SQL, Python, Power BI and Tableau projects, experience, certificates and writing.
 
 ### stats
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/0-profile-details.svg" alt="Parth Soni's GitHub profile details" width="700">
+<a href="https://github.com/parth-soni-10"><img src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/0-profile-details.svg" alt="Parth Soni's GitHub profile details" width="700"></a>
 </p>
 
 <p align="center">
-<img align="top" src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Parth Soni's most commit language" width="340">&nbsp;&nbsp;<img align="top" src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/3-stats.svg" alt="Parth Soni's GitHub stats" width="340">
+<a href="https://github.com/parth-soni-10?tab=repositories"><img align="top" src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Parth Soni's most commit language" width="340"></a>&nbsp;&nbsp;<a href="https://github.com/parth-soni-10"><img align="top" src="https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/3-stats.svg" alt="Parth Soni's GitHub stats" width="340"></a>
 </p>
 
 ### productive time
 
-![Commits by hour of day in Europe/Dublin](https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/4-productive-time.svg?v=202612290119)
+![Commits by hour of day in Europe/Dublin](https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/4-productive-time.svg?v=202612290213)
 
 ### tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+`Python` · `SQL` · `Rust` · `TypeScript` · `Cloudflare` · `Supabase`
 
 ### projects
 
@@ -50,12 +55,6 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 <p><a href="https://github.com/parth-soni-10/Portfolio-website">repo</a> · <a href="https://parth-portfolio-wb.pages.dev/">live</a></p>
 </div>
 <div>
-<p align="center"><a href="https://cents-app.pages.dev/"><img src="https://cents-app.pages.dev/share-card.png" alt="cents. expense tracker" width="420"></a></p>
-<h3><a href="https://cents-app.pages.dev/">cents.</a></h3>
-<p>A calm, private expense tracker that runs in the browser: log expenses by typing, set a budget and track balances and bills.</p>
-<p><a href="https://github.com/parth-soni-10/Expense-Tracker">repo</a> · <a href="https://cents-app.pages.dev/">live</a></p>
-</div>
-<div>
 <p align="center"><a href="https://rbiweeklydashboard.pages.dev/"><img src="https://rbiweeklydashboard.pages.dev/og-image.png" alt="RBI Weekly Dashboard" width="420"></a></p>
 <h3><a href="https://rbiweeklydashboard.pages.dev/">RBI Weekly Dashboard</a></h3>
 <p>Weekly RBI figures in one dashboard: reserves, gold, the rupee and markets, with week-by-week comparison.</p>
@@ -72,6 +71,18 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 <h3><a href="https://contenttrackerdashboard.pages.dev/">Content Tracker</a></h3>
 <p>A personal watchlist dashboard for films and series, with genre, platform, screen-time and yearly views.</p>
 <p><a href="https://github.com/parth-soni-10/ContentTrackerDashboard">repo</a> · <a href="https://contenttrackerdashboard.pages.dev/">live</a></p>
+</div>
+<div>
+<p align="center"><a href="https://terralensearth.pages.dev/"><img src="https://terralensearth.pages.dev/og-image.png" alt="TerraLens — NASA Earth trend explorer" width="420"></a></p>
+<h3><a href="https://terralensearth.pages.dev/">TerraLens</a></h3>
+<p>A NASA Earth trend explorer: 46 complete years of observations across 259 global tiles and 26 signals, with uncertainty and limits shown.</p>
+<p><a href="https://terralensearth.pages.dev/">live</a></p>
+</div>
+<div>
+<p align="center"><a href="https://cents-app.pages.dev/"><img src="https://cents-app.pages.dev/share-card.png" alt="cents. expense tracker" width="420"></a></p>
+<h3><a href="https://cents-app.pages.dev/">cents.</a></h3>
+<p>A calm, private expense tracker that runs in the browser: log expenses by typing, set a budget and track balances and bills.</p>
+<p><a href="https://github.com/parth-soni-10/Expense-Tracker">repo</a> · <a href="https://cents-app.pages.dev/">live</a></p>
 </div>
 
 **say hi:** [portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [Medium](https://medium.com/@soni.soni.parth)

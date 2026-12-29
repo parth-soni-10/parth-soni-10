@@ -220,7 +220,6 @@ function buildSvg(theme, d) {
     <rect x="38" y="19" width="4" height="15" fill="${theme.accent}"/>
     <rect x="44" y="28" width="4" height="6" fill="${theme.accent}"/>
     <text x="58" y="29" class="title" font-size="15" fill="${theme.ink}">TINY ANALYST</text>
-    <text x="58" y="43" font-size="10.5" fill="${theme.muted}">a small pixel desk, fed by live GitHub data</text>
     <circle cx="676" cy="26" r="3.5" fill="${theme.live}" class="live"/>
     <text x="928" y="29" text-anchor="end" font-size="10" letter-spacing="0.7" fill="${theme.muted}">LIVE · UPDATED ${esc(d.updatedLabel.toUpperCase())}</text>
   </g>
