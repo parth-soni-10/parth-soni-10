@@ -13,7 +13,7 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 - [Game Hours](https://gamehours.pages.dev/) — logs Windows game sessions automatically and shows play time in a web dashboard.
 - [Irish Visa Tracker](https://irishvisaupdatetracker.pages.dev/) — searches published Irish visa decisions from six offices by application number.
 - [TerraLens](https://terralensearth.pages.dev/) — a NASA Earth trend explorer with 46 years of observations across 259 global tiles and 26 signals.
-- [cents.](https://cents-app.pages.dev/) — a calm, private expense tracker that runs in the browser.
+- [Herbarium](https://github.com/parth-soni-10/herbarium-expense-tracker) — a cosy Android expense tracker with medicine jars, rewards and offline storage.
 - [Portfolio](https://parth-portfolio-wb.pages.dev/) — my data analytics portfolio: SQL, Python, Power BI and Tableau projects, experience, certificates and writing.
 
 ### stats
@@ -79,10 +79,10 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 <p><a href="https://terralensearth.pages.dev/">live</a></p>
 </div>
 <div>
-<p align="center"><a href="https://cents-app.pages.dev/"><img src="https://cents-app.pages.dev/share-card.png" alt="cents. expense tracker" width="420"></a></p>
-<h3><a href="https://cents-app.pages.dev/">cents.</a></h3>
-<p>A calm, private expense tracker that runs in the browser: log expenses by typing, set a budget and track balances and bills.</p>
-<p><a href="https://github.com/parth-soni-10/Expense-Tracker">repo</a> · <a href="https://cents-app.pages.dev/">live</a></p>
+<p align="center"><a href="https://github.com/parth-soni-10/herbarium-expense-tracker"><img src="https://raw.githubusercontent.com/parth-soni-10/herbarium-expense-tracker/main/docs/screenshots/home.png" alt="Herbarium home screen with Maomao the mascot" width="220"></a></p>
+<h3><a href="https://github.com/parth-soni-10/herbarium-expense-tracker">Herbarium</a></h3>
+<p>A cosy, offline Android expense tracker: money lives in drawers and medicine jars, and saving earns herbs, tea sets and lanterns.</p>
+<p><a href="https://github.com/parth-soni-10/herbarium-expense-tracker">repo</a> · <a href="https://github.com/parth-soni-10/herbarium-expense-tracker/releases/tag/stable-latest">APK</a></p>
 </div>
 
 **say hi:** [portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [Medium](https://medium.com/@soni.soni.parth)
