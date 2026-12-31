@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/tiny-analyst.svg?v=202612311334" alt="Tiny Analyst card: a pixel analyst at a desk, with live GitHub status, commits this week and current streak." width="100%">
+  <img src="assets/tiny-analyst.svg?v=202612312253" alt="Tiny Analyst card: a pixel analyst at a desk, with live GitHub status, commits this week and current streak." width="100%">
 </p>
 
 Data analyst in Dublin. I turn messy data into clear dashboards and small tools. Python · SQL · Rust · TypeScript · Cloudflare · Supabase.
@@ -32,7 +32,7 @@ Notes on data, dashboards and small tools on [Medium](https://medium.com/@soni.s
 
 ### productive time
 
-![Commits by hour of day in Europe/Dublin](https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/4-productive-time.svg?v=202612311334)
+![Commits by hour of day in Europe/Dublin](https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/4-productive-time.svg?v=202612312253)
 
 Live cards refresh every 6 hours from the public GitHub API.
 
