@@ -5,7 +5,7 @@
 Data analyst in Dublin. I turn messy data into clear dashboards and small tools. Python · SQL · Rust · TypeScript · Cloudflare · Supabase.
 
 <p align="center">
-  <a href="https://parth-portfolio-wb.pages.dev/"><b>Portfolio</b></a> · <a href="https://github.com/parth-soni-10"><b>GitHub</b></a> · <a href="https://medium.com/@soni.soni.parth"><b>Medium</b></a>
+  <a href="https://parth-portfolio-wb.pages.dev/"><b>Portfolio</b></a> · <a href="https://github.com/parth-soni-10"><b>GitHub</b></a> · <a href="https://medium.com/@soni.soni.parth/feed"><b>Medium</b></a>
 </p>
 
 ### building lately
@@ -18,7 +18,7 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 
 ### writing
 
-Notes on data, dashboards and small tools on [Medium](https://medium.com/@soni.soni.parth).
+Notes on data, dashboards and small tools on [Medium](https://medium.com/@soni.soni.parth/feed).
 
 ### stats
 
@@ -91,4 +91,4 @@ Live cards refresh every 6 hours from the public GitHub API.
 <p><a href="https://github.com/parth-soni-10/herbarium-expense-tracker">repo</a> · <a href="https://github.com/parth-soni-10/herbarium-expense-tracker/releases/tag/stable-latest">APK</a></p>
 </div>
 
-**say hi:** [portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [Medium](https://medium.com/@soni.soni.parth)
+**say hi:** [portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [Medium](https://medium.com/@soni.soni.parth/feed)
