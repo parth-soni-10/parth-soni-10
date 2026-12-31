@@ -16,6 +16,10 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 - [Herbarium](https://github.com/parth-soni-10/herbarium-expense-tracker) — a cosy Android expense tracker with medicine jars, rewards and offline storage.
 - [Portfolio](https://parth-portfolio-wb.pages.dev/) — my data analytics portfolio: SQL, Python, Power BI and Tableau projects, experience, certificates and writing.
 
+### writing
+
+Notes on data, dashboards and small tools on [Medium](https://medium.com/@soni.soni.parth).
+
 ### stats
 
 <p align="center">
@@ -29,6 +33,8 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 ### productive time
 
 ![Commits by hour of day in Europe/Dublin](https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/4-productive-time.svg?v=202612302300)
+
+Live cards refresh every 6 hours from the public GitHub API.
 
 ### tools
 
