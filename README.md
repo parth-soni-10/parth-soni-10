@@ -5,7 +5,7 @@
 Data analyst in Dublin. I turn messy data into clear dashboards and small tools. Python · SQL · Rust · TypeScript · Cloudflare · Supabase.
 
 <p align="center">
-  <a href="https://parth-portfolio-wb.pages.dev/"><b>Portfolio</b></a> · <a href="https://github.com/parth-soni-10"><b>GitHub</b></a> · <a href="https://medium.com/@soni.soni.parth"><b>Medium</b></a>
+  <a href="https://parth-portfolio-wb.pages.dev/"><b>Portfolio</b></a> · <a href="https://github.com/parth-soni-10"><b>GitHub</b></a> · <a href="https://medium.com/@soni.soni.parth/feed"><b>Medium</b></a>
 </p>
 
 ### building lately
@@ -15,6 +15,10 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 - [TerraLens](https://terralensearth.pages.dev/) — a NASA Earth trend explorer with 46 years of observations across 259 global tiles and 26 signals.
 - [Herbarium](https://github.com/parth-soni-10/herbarium-expense-tracker) — a cosy Android expense tracker with medicine jars, rewards and offline storage.
 - [Portfolio](https://parth-portfolio-wb.pages.dev/) — my data analytics portfolio: SQL, Python, Power BI and Tableau projects, experience, certificates and writing.
+
+### writing
+
+Notes on data, dashboards and small tools on [Medium](https://medium.com/@soni.soni.parth/feed).
 
 ### stats
 
@@ -29,6 +33,8 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 ### productive time
 
 ![Commits by hour of day in Europe/Dublin](https://raw.githubusercontent.com/parth-soni-10/parth-soni-10/main/profile-summary-card-output/github/4-productive-time.svg?v=202612310359)
+
+Live cards refresh every 6 hours from the public GitHub API.
 
 ### tools
 
@@ -85,4 +91,4 @@ Data analyst in Dublin. I turn messy data into clear dashboards and small tools.
 <p><a href="https://github.com/parth-soni-10/herbarium-expense-tracker">repo</a> · <a href="https://github.com/parth-soni-10/herbarium-expense-tracker/releases/tag/stable-latest">APK</a></p>
 </div>
 
-**say hi:** [portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [Medium](https://medium.com/@soni.soni.parth)
+**say hi:** [portfolio](https://parth-portfolio-wb.pages.dev/) · [GitHub](https://github.com/parth-soni-10) · [Medium](https://medium.com/@soni.soni.parth/feed)
